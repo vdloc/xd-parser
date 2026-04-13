@@ -1,3 +1,9 @@
+# XD Parser
+
+## Description
+
+XD Parser is a dedicated tool for parsing Adobe XD design files. It supports .xd formats, enabling the extraction of design elements like artboards and components for use in automated development workflows. By providing structured data outputs, it simplifies the integration of design assets into various target platforms and applications.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

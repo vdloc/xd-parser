@@ -1,3 +1,4 @@
+export const unstable_instant = { prefetch: 'static' }
 "use client";
 
 import Image from "next/image";
